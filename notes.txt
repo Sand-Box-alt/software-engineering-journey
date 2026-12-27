@@ -1,0 +1,1 @@
+Day 1: Connected Git Bash to GitHub!
